@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.tmp/
+# Local RenderDoc captures. Keep only the tiny contract fixtures used by unit tests.
+*.rdc
+!tests/fixtures/allowed/frame.rdc
+!tests/fixtures/allowed/second.rdc
+!tests/fixtures/allowed/third.rdc
+!tests/fixtures/outside/outside.rdc
+# Directories that only contain captures.
+GSR2/
+MCGG/
+pytest-cache-files-*/
+.renderdoc-mcp-bridge.json
+.renderdoc-mcp-spool/
+artifacts/
+dist/
+build/

@@ -1,0 +1,7 @@
+{
+  "transport": "file-spool",
+  "spool_dir": "C:\\path\\to\\RenderDoc_MCP\\.renderdoc-mcp-spool",
+  "token": "replace-with-at-least-32-random-characters",
+  "request_timeout_seconds": 120,
+  "load_timeout_seconds": 120
+}

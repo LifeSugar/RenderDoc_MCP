@@ -1,0 +1,9 @@
+{
+  "extension_api": 1,
+  "name": "RenderDoc MCP Bridge",
+  "version": "0.3.0",
+  "minimum_renderdoc": "1.44",
+  "description": "Authenticated local bridge between qrenderdoc and RenderDoc MCP.",
+  "author": "RenderDoc MCP contributors",
+  "url": "https://github.com/baldurk/renderdoc"
+}
